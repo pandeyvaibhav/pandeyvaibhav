@@ -29,7 +29,7 @@
 
 <div align="center">
 
-**🤖 AI & Agents**
+**🤖 AI & Agents - Anything and Everything **
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
